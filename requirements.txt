@@ -1,5 +1,0 @@
-streamlit>=1.38,<2
-pandas>=2.0
-biopython>=1.83
-plotly>=5.20
-reportlab>=4.0
